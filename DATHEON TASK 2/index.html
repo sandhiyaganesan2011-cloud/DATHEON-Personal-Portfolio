@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>My Task Manager</h1>
+        <!-- Welcome Header -->
+
+<div class="welcome-header">
+    <h2 id="greeting">Welcome!</h2>
+    <p id="currentDate"></p>
+    <p>Stay focused and make today productive!</p>
+</div>
+        <!-- Productivity Summary -->
+<div class="summary-container">
+
+    <div class="summary-card">
+        <h3>Total Tasks</h3>
+        <p id="totalTasks">0</p>
+    </div>
+    <!-- Productivity Progress Circle -->
+
+<div class="progress-section">
+    <h2>Overall Productivity</h2>
+
+    <div class="progress-circle" id="progressCircle">
+        <span id="progressText">0%</span>
+    </div>
+
+    <p>Keep going! You're doing great.</p>
+</div>
+
+    <div class="summary-card">
+        <h3>Active Tasks</h3>
+        <p id="activeTasks">0</p>
+    </div>
+
+    <div class="summary-card">
+        <h3>Completed Tasks</h3>
+        <p id="completedTasks">0</p>
+    </div>
+
+    <div class="summary-card">
+        <h3>Completion Rate</h3>
+        <p id="completionRate">0%</p>
+    </div>
+
+</div>
+        <p>Organize your daily activities</p>
+
+        <div class="task-input">
+            <input type="text" id="taskInput"
+            placeholder="Enter your task">
+
+            <select id="category">
+                <option value="Work">Work</option>
+                <option value="Personal">Personal</option>
+                <option value="Study">Study</option>
+            </select>
+
+            <input type="date" id="dueDate">
+
+            <button id="addTask">Add Task</button>
+        </div>
+
+        <input type="text" id="searchInput"
+        placeholder="Search tasks...">
+
+        <div class="filters">
+            <button data-filter="all">All</button>
+            <button data-filter="active">Active</button>
+            <button data-filter="completed">Completed</button>
+        </div>
+
+        <div id="taskList"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
